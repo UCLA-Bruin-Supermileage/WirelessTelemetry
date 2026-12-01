@@ -616,7 +616,7 @@
       "default_line_thickness": 6.0,
       "default_text_size": 50.0,
       "field_names": [],
-      "hop_over_size_choice": 0,
+      "hop_over_size_choice": 2,
       "intersheets_ref_own_page": false,
       "intersheets_ref_prefix": "",
       "intersheets_ref_short": false,
@@ -649,7 +649,7 @@
         "uuid": "4ff20a1b-ad4b-4d84-b866-365abf1b776e"
       }
     ],
-    "used_designators": "U3-4,U101,U201-202,U301,L201-202,D201-204,D301-302,#PWR201-230,#PWR301-307,C201-212,C301-302,F201,J101-102,J201,J301-302,Q201-204,R201-214,R301-303",
+    "used_designators": "#PWR101-105,#PWR401-404,C101-108,C401-402,R401-406,J401",
     "variants": []
   },
   "sheets": [
@@ -664,6 +664,10 @@
     [
       "77eb3c83-ccb4-476a-ae09-97301cd3ec60",
       "XBee Pro 900 HP"
+    ],
+    [
+      "5dde9967-16f8-488b-9dc9-a009a9d44bcc",
+      "MicroSD"
     ]
   ],
   "text_variables": {},

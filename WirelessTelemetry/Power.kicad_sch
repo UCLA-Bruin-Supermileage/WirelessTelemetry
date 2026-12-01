@@ -3480,7 +3480,7 @@
 		(stroke
 			(width 0)
 			(type dash_dot)
-			(color 50 128 255 1)
+			(color 0 0 255 1)
 		)
 		(fill
 			(type none)
@@ -3540,10 +3540,10 @@
 		(at 19.558 130.556 0)
 		(effects
 			(font
-				(size 2 2)
+				(size 2.032 2.032)
 				(thickness 0.254)
 				(bold yes)
-				(color 84 255 65 1)
+				(color 0 255 0 1)
 			)
 		)
 		(uuid "1e63df00-ad22-4e8f-9885-752057629ead")
@@ -3553,7 +3553,7 @@
 		(at 23.368 42.926 0)
 		(effects
 			(font
-				(size 2 2)
+				(size 2.032 2.032)
 				(thickness 0.254)
 				(bold yes)
 				(color 84 255 65 1)
@@ -3573,13 +3573,13 @@
 	)
 	(text "5V BUCK CONVERTER\n"
 		(exclude_from_sim no)
-		(at 122.174 123.698 0)
+		(at 122.428 127.762 0)
 		(effects
 			(font
-				(size 2 2)
+				(size 2.032 2.032)
 				(thickness 0.254)
 				(bold yes)
-				(color 0 255 3 1)
+				(color 0 255 0 1)
 			)
 		)
 		(uuid "670ce316-511c-4b7e-8bf3-81775030817a")
@@ -3606,15 +3606,15 @@
 		)
 		(uuid "73cc9f3f-fb59-43bd-be37-bdce613df093")
 	)
-	(text "RF FILTER\n"
+	(text "80"
 		(exclude_from_sim no)
 		(at 20.574 78.486 0)
 		(effects
 			(font
-				(size 2 2)
+				(size 2.032 2.032)
 				(thickness 0.254)
 				(bold yes)
-				(color 0 255 8 1)
+				(color 0 255 0 1)
 			)
 		)
 		(uuid "83c9a308-a367-47d8-ab8a-2c452aac20c6")
@@ -3633,13 +3633,13 @@
 	)
 	(text "12V-5V CONVERSION LOGIC"
 		(exclude_from_sim no)
-		(at 222.758 127.762 0)
+		(at 219.71 128.27 0)
 		(effects
 			(font
-				(size 1.524 1.524)
+				(size 1.27 1.27)
 				(thickness 0.254)
 				(bold yes)
-				(color 0 244 255 1)
+				(color 0 255 255 1)
 			)
 		)
 		(uuid "aed28420-f31f-450b-ae81-fd6dce301c8d")
@@ -3649,10 +3649,10 @@
 		(at 26.67 195.326 0)
 		(effects
 			(font
-				(size 2 2)
+				(size 2.032 2.032)
 				(thickness 0.254)
 				(bold yes)
-				(color 13 255 9 1)
+				(color 0 255 0 1)
 			)
 		)
 		(uuid "c9f76990-ca24-49a8-8512-628a857186ee")
@@ -3672,10 +3672,10 @@
 		(at 66.04 42.926 0)
 		(effects
 			(font
-				(size 2 2)
+				(size 2.032 2.032)
 				(thickness 0.254)
 				(bold yes)
-				(color 0 255 1 1)
+				(color 0 255 0 1)
 			)
 		)
 		(uuid "dd741b21-41cc-4a2b-8055-e68326069ed5")
