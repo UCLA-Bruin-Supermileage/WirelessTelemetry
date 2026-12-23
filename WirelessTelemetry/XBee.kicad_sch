@@ -2615,7 +2615,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "03a2fccb-0348-441e-8d8f-65201eaf12bc")
-		(property "Reference" "JXB_R"
+		(property "Reference" "JXB_R301"
 			(at 171.45 55.8799 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2705,7 +2705,7 @@
 		(instances
 			(project "WirelessTelemetry"
 				(path "/4ff20a1b-ad4b-4d84-b866-365abf1b776e/77eb3c83-ccb4-476a-ae09-97301cd3ec60"
-					(reference "JXB_R")
+					(reference "JXB_R301")
 					(unit 1)
 				)
 			)
@@ -2723,7 +2723,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "07a0e0f8-ef7a-46d5-99f3-6a1aa133c002")
-		(property "Reference" "#PWR0301"
+		(property "Reference" "#PWR0303"
 			(at 72.39 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -2784,7 +2784,7 @@
 		(instances
 			(project "WirelessTelemetry"
 				(path "/4ff20a1b-ad4b-4d84-b866-365abf1b776e/77eb3c83-ccb4-476a-ae09-97301cd3ec60"
-					(reference "#PWR0301")
+					(reference "#PWR0303")
 					(unit 1)
 				)
 			)
@@ -2801,7 +2801,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1bbce56a-474d-416a-8ecb-f1736e197bfc")
-		(property "Reference" "R301"
+		(property "Reference" "R303"
 			(at 128.8415 67.056 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2863,7 +2863,7 @@
 		(instances
 			(project "WirelessTelemetry"
 				(path "/4ff20a1b-ad4b-4d84-b866-365abf1b776e/77eb3c83-ccb4-476a-ae09-97301cd3ec60"
-					(reference "R301")
+					(reference "R303")
 					(unit 1)
 				)
 			)
@@ -2881,7 +2881,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "1e6c4e22-e727-4215-a259-5362a2c7d895")
-		(property "Reference" "D302"
+		(property "Reference" "D301"
 			(at 136.8425 52.07 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2954,7 +2954,7 @@
 		(instances
 			(project "WirelessTelemetry"
 				(path "/4ff20a1b-ad4b-4d84-b866-365abf1b776e/77eb3c83-ccb4-476a-ae09-97301cd3ec60"
-					(reference "D302")
+					(reference "D301")
 					(unit 1)
 				)
 			)
@@ -2972,7 +2972,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "240cf872-aad5-40bc-ba5a-a140619a72aa")
-		(property "Reference" "#PWR0302"
+		(property "Reference" "#PWR0307"
 			(at 146.05 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -3033,7 +3033,7 @@
 		(instances
 			(project "WirelessTelemetry"
 				(path "/4ff20a1b-ad4b-4d84-b866-365abf1b776e/77eb3c83-ccb4-476a-ae09-97301cd3ec60"
-					(reference "#PWR0302")
+					(reference "#PWR0307")
 					(unit 1)
 				)
 			)
@@ -3051,7 +3051,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "406960a2-912b-4a19-a001-84517093800a")
-		(property "Reference" "#PWR0306"
+		(property "Reference" "#PWR0302"
 			(at 72.39 30.48 0)
 			(hide yes)
 			(show_name no)
@@ -3111,7 +3111,7 @@
 		(instances
 			(project "WirelessTelemetry"
 				(path "/4ff20a1b-ad4b-4d84-b866-365abf1b776e/77eb3c83-ccb4-476a-ae09-97301cd3ec60"
-					(reference "#PWR0306")
+					(reference "#PWR0302")
 					(unit 1)
 				)
 			)
@@ -3129,7 +3129,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "4cb3fc84-8741-4d66-beaa-f536a363c9c1")
-		(property "Reference" "#PWR0305"
+		(property "Reference" "#PWR0304"
 			(at 76.2 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -3189,7 +3189,7 @@
 		(instances
 			(project "WirelessTelemetry"
 				(path "/4ff20a1b-ad4b-4d84-b866-365abf1b776e/77eb3c83-ccb4-476a-ae09-97301cd3ec60"
-					(reference "#PWR0305")
+					(reference "#PWR0304")
 					(unit 1)
 				)
 			)
@@ -3207,7 +3207,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "5551a3f3-1aa0-449b-8d7b-473f7cc0889b")
-		(property "Reference" "R302"
+		(property "Reference" "R301"
 			(at 78.74 68.5799 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3271,7 +3271,7 @@
 		(instances
 			(project "WirelessTelemetry"
 				(path "/4ff20a1b-ad4b-4d84-b866-365abf1b776e/77eb3c83-ccb4-476a-ae09-97301cd3ec60"
-					(reference "R302")
+					(reference "R301")
 					(unit 1)
 				)
 			)
@@ -3289,7 +3289,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "7af9c9df-1dab-4053-bc2b-7c3ce862e6b5")
-		(property "Reference" "JXB_L"
+		(property "Reference" "JXB_L301"
 			(at 58.42 36.83 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3377,7 +3377,7 @@
 		(instances
 			(project "WirelessTelemetry"
 				(path "/4ff20a1b-ad4b-4d84-b866-365abf1b776e/77eb3c83-ccb4-476a-ae09-97301cd3ec60"
-					(reference "JXB_L")
+					(reference "JXB_L301")
 					(unit 1)
 				)
 			)
@@ -3476,7 +3476,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "932ff3cc-b923-4a7e-bc7f-bb1fa7963e39")
-		(property "Reference" "#PWR0304"
+		(property "Reference" "#PWR0306"
 			(at 123.19 69.85 0)
 			(hide yes)
 			(show_name no)
@@ -3536,7 +3536,7 @@
 		(instances
 			(project "WirelessTelemetry"
 				(path "/4ff20a1b-ad4b-4d84-b866-365abf1b776e/77eb3c83-ccb4-476a-ae09-97301cd3ec60"
-					(reference "#PWR0304")
+					(reference "#PWR0306")
 					(unit 1)
 				)
 			)
@@ -3634,7 +3634,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "95220554-d7ca-4149-bda4-ca31882b0024")
-		(property "Reference" "D301"
+		(property "Reference" "D302"
 			(at 137.414 67.056 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3707,7 +3707,7 @@
 		(instances
 			(project "WirelessTelemetry"
 				(path "/4ff20a1b-ad4b-4d84-b866-365abf1b776e/77eb3c83-ccb4-476a-ae09-97301cd3ec60"
-					(reference "D301")
+					(reference "D302")
 					(unit 1)
 				)
 			)
@@ -3725,7 +3725,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b201508a-1b4d-432e-9af7-35879f8066b3")
-		(property "Reference" "R303"
+		(property "Reference" "R302"
 			(at 128.27 52.07 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3787,7 +3787,7 @@
 		(instances
 			(project "WirelessTelemetry"
 				(path "/4ff20a1b-ad4b-4d84-b866-365abf1b776e/77eb3c83-ccb4-476a-ae09-97301cd3ec60"
-					(reference "R303")
+					(reference "R302")
 					(unit 1)
 				)
 			)
@@ -3805,7 +3805,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b2f1d29b-2d92-4140-a4e7-1dbeac7dee19")
-		(property "Reference" "#PWR0307"
+		(property "Reference" "#PWR0305"
 			(at 123.19 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -3865,7 +3865,7 @@
 		(instances
 			(project "WirelessTelemetry"
 				(path "/4ff20a1b-ad4b-4d84-b866-365abf1b776e/77eb3c83-ccb4-476a-ae09-97301cd3ec60"
-					(reference "#PWR0307")
+					(reference "#PWR0305")
 					(unit 1)
 				)
 			)
@@ -3883,7 +3883,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "dcb4b3b5-8960-49ca-be43-7d6c8918e872")
-		(property "Reference" "#PWR0303"
+		(property "Reference" "#PWR0301"
 			(at 69.85 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -3943,7 +3943,7 @@
 		(instances
 			(project "WirelessTelemetry"
 				(path "/4ff20a1b-ad4b-4d84-b866-365abf1b776e/77eb3c83-ccb4-476a-ae09-97301cd3ec60"
-					(reference "#PWR0303")
+					(reference "#PWR0301")
 					(unit 1)
 				)
 			)
