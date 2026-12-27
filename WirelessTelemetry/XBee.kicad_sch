@@ -1641,12 +1641,13 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Device:R"
+		(symbol "Device:R_Small_US"
 			(pin_numbers
 				(hide yes)
 			)
 			(pin_names
-				(offset 0)
+				(offset 0.254)
+				(hide yes)
 			)
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -1654,27 +1655,29 @@
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
 			(property "Reference" "R"
-				(at 2.032 0 90)
+				(at 0.762 0.508 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
+					(justify left)
 				)
 			)
-			(property "Value" "R"
-				(at 0 0 90)
+			(property "Value" "R_Small_US"
+				(at 0.762 -1.016 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
+					(justify left)
 				)
 			)
 			(property "Footprint" ""
-				(at -1.778 0 90)
+				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -1695,7 +1698,7 @@
 					)
 				)
 			)
-			(property "Description" "Resistor"
+			(property "Description" "Resistor, small US symbol"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1706,7 +1709,7 @@
 					)
 				)
 			)
-			(property "ki_keywords" "R res resistor"
+			(property "ki_keywords" "r resistor"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1728,23 +1731,34 @@
 					)
 				)
 			)
-			(symbol "R_0_1"
-				(rectangle
-					(start -1.016 -2.54)
-					(end 1.016 2.54)
+			(symbol "R_Small_US_1_1"
+				(polyline
+					(pts
+						(xy 0 1.524) (xy 1.016 1.143) (xy 0 0.762) (xy -1.016 0.381) (xy 0 0)
+					)
 					(stroke
-						(width 0.254)
+						(width 0)
 						(type default)
 					)
 					(fill
 						(type none)
 					)
 				)
-			)
-			(symbol "R_1_1"
+				(polyline
+					(pts
+						(xy 0 0) (xy 1.016 -0.381) (xy 0 -0.762) (xy -1.016 -1.143) (xy 0 -1.524)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
 				(pin passive line
-					(at 0 3.81 270)
-					(length 1.27)
+					(at 0 2.54 270)
+					(length 1.016)
 					(name ""
 						(effects
 							(font
@@ -1761,8 +1775,8 @@
 					)
 				)
 				(pin passive line
-					(at 0 -3.81 90)
-					(length 1.27)
+					(at 0 -2.54 90)
+					(length 1.016)
 					(name ""
 						(effects
 							(font
@@ -2138,12 +2152,44 @@
 		(uuid "ed470b3d-fe96-4c3b-93f8-c34ebdecc8e7")
 	)
 	(no_connect
+		(at 67.31 59.69)
+		(uuid "0266e2bf-fad0-4e37-a47e-a67a3c195cf3")
+	)
+	(no_connect
 		(at 67.31 62.23)
 		(uuid "0dd747be-3f80-43c6-b6c1-f99c955e7349")
 	)
+	(no_connect
+		(at 157.48 45.72)
+		(uuid "7344d23b-e860-4ef4-95a8-873e27c26220")
+	)
+	(no_connect
+		(at 157.48 53.34)
+		(uuid "851b53bd-38d2-4948-9ee1-7d6f094f6b1c")
+	)
+	(no_connect
+		(at 157.48 48.26)
+		(uuid "9875db4a-1630-461e-8c03-c760fe6af9a2")
+	)
+	(no_connect
+		(at 67.31 57.15)
+		(uuid "b98e7dd0-7842-4d8e-b432-e8c082db2920")
+	)
+	(no_connect
+		(at 157.48 50.8)
+		(uuid "da45ba75-ecf5-443d-96e4-819b05a9d441")
+	)
+	(no_connect
+		(at 67.31 52.07)
+		(uuid "f926cd20-4bda-4076-b8dd-676f8722a911")
+	)
+	(no_connect
+		(at 157.48 68.58)
+		(uuid "faf0eeaa-5705-4ed6-8fe7-c4b9160bc926")
+	)
 	(wire
 		(pts
-			(xy 132.08 63.5) (xy 134.62 63.5)
+			(xy 130.81 63.5) (xy 134.62 63.5)
 		)
 		(stroke
 			(width 0)
@@ -2183,7 +2229,7 @@
 	)
 	(wire
 		(pts
-			(xy 123.19 63.5) (xy 124.46 63.5)
+			(xy 123.19 63.5) (xy 125.73 63.5)
 		)
 		(stroke
 			(width 0)
@@ -2223,7 +2269,7 @@
 	)
 	(wire
 		(pts
-			(xy 123.19 58.42) (xy 124.46 58.42)
+			(xy 123.19 58.42) (xy 125.73 58.42)
 		)
 		(stroke
 			(width 0)
@@ -2253,7 +2299,7 @@
 	)
 	(wire
 		(pts
-			(xy 76.2 74.93) (xy 76.2 73.66)
+			(xy 76.2 71.12) (xy 76.2 74.93)
 		)
 		(stroke
 			(width 0)
@@ -2303,7 +2349,7 @@
 	)
 	(wire
 		(pts
-			(xy 132.08 58.42) (xy 134.62 58.42)
+			(xy 130.81 58.42) (xy 134.62 58.42)
 		)
 		(stroke
 			(width 0)
@@ -2791,85 +2837,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
-		(at 128.27 63.5 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "1bbce56a-474d-416a-8ecb-f1736e197bfc")
-		(property "Reference" "R303"
-			(at 128.8415 67.056 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "1k"
-			(at 128.8415 69.596 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 128.27 65.278 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 128.27 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 128.27 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "dfdc571d-d403-43a4-8b27-fbb3998acbe2")
-		)
-		(pin "2"
-			(uuid "2ad3a94c-66b4-4ada-bcf4-23b3f81ea6be")
-		)
-		(instances
-			(project "WirelessTelemetry"
-				(path "/4ff20a1b-ad4b-4d84-b866-365abf1b776e/77eb3c83-ccb4-476a-ae09-97301cd3ec60"
-					(reference "R303")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:LED")
 		(at 138.43 58.42 0)
 		(unit 1)
@@ -3040,6 +3007,86 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:R_Small_US")
+		(at 128.27 58.42 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "3b97fb84-b1ab-418e-9b01-4f2e7862f09e")
+		(property "Reference" "R301"
+			(at 128.27 52.07 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "1k"
+			(at 128.27 54.61 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 128.27 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 128.27 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor, small US symbol"
+			(at 128.27 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "197b05f2-47d8-4f31-9ae7-8e4bd9ae1552")
+		)
+		(pin "2"
+			(uuid "2810232c-df1e-4f5c-9b11-331a044a1b64")
+		)
+		(instances
+			(project "WirelessTelemetry"
+				(path "/4ff20a1b-ad4b-4d84-b866-365abf1b776e/77eb3c83-ccb4-476a-ae09-97301cd3ec60"
+					(reference "R301")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 72.39 36.83 180)
 		(unit 1)
@@ -3112,6 +3159,86 @@
 			(project "WirelessTelemetry"
 				(path "/4ff20a1b-ad4b-4d84-b866-365abf1b776e/77eb3c83-ccb4-476a-ae09-97301cd3ec60"
 					(reference "#PWR0302")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Small_US")
+		(at 128.27 63.5 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "460f7048-1384-4804-a365-9201a5c1feb3")
+		(property "Reference" "R302"
+			(at 128.27 57.15 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "1k"
+			(at 128.27 59.69 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 128.27 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 128.27 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor, small US symbol"
+			(at 128.27 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "1133b13f-730d-46b8-a3e0-f50574e0253d")
+		)
+		(pin "2"
+			(uuid "eab0508d-424c-4084-aa28-aa3c1e7c2c2d")
+		)
+		(instances
+			(project "WirelessTelemetry"
+				(path "/4ff20a1b-ad4b-4d84-b866-365abf1b776e/77eb3c83-ccb4-476a-ae09-97301cd3ec60"
+					(reference "R302")
 					(unit 1)
 				)
 			)
@@ -3196,8 +3323,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
-		(at 76.2 69.85 0)
+		(lib_id "Device:R_Small_US")
+		(at 76.2 68.58 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3206,9 +3333,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "5551a3f3-1aa0-449b-8d7b-473f7cc0889b")
-		(property "Reference" "R301"
-			(at 78.74 68.5799 0)
+		(uuid "4f6622f9-48df-4ead-83bf-ce3bc6326ebb")
+		(property "Reference" "R304"
+			(at 78.74 67.3099 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3219,7 +3346,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 78.74 71.1199 0)
+			(at 78.74 69.8499 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3230,7 +3357,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 74.422 69.85 90)
+			(at 76.2 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3241,7 +3368,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 76.2 69.85 0)
+			(at 76.2 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3251,8 +3378,8 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
-			(at 76.2 69.85 0)
+		(property "Description" "Resistor, small US symbol"
+			(at 76.2 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3263,15 +3390,15 @@
 			)
 		)
 		(pin "1"
-			(uuid "fc8996ec-b3ff-4efc-bd7d-b7d4542b9685")
+			(uuid "38b9312f-6884-4705-89f5-8020e9234510")
 		)
 		(pin "2"
-			(uuid "b0fb9b16-7980-4ba5-a8ac-7be45aa31758")
+			(uuid "97dbf405-6369-42fa-b31b-f23bd44bcb9c")
 		)
 		(instances
 			(project "WirelessTelemetry"
 				(path "/4ff20a1b-ad4b-4d84-b866-365abf1b776e/77eb3c83-ccb4-476a-ae09-97301cd3ec60"
-					(reference "R301")
+					(reference "R304")
 					(unit 1)
 				)
 			)
@@ -3708,86 +3835,6 @@
 			(project "WirelessTelemetry"
 				(path "/4ff20a1b-ad4b-4d84-b866-365abf1b776e/77eb3c83-ccb4-476a-ae09-97301cd3ec60"
 					(reference "D302")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 128.27 58.42 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "b201508a-1b4d-432e-9af7-35879f8066b3")
-		(property "Reference" "R302"
-			(at 128.27 52.07 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "1k"
-			(at 128.27 54.61 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 128.27 60.198 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 128.27 58.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 128.27 58.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "f3c76514-5327-4428-ab11-e6f4e9998628")
-		)
-		(pin "2"
-			(uuid "683390f0-b2ff-4e1e-8cbd-20f752405a09")
-		)
-		(instances
-			(project "WirelessTelemetry"
-				(path "/4ff20a1b-ad4b-4d84-b866-365abf1b776e/77eb3c83-ccb4-476a-ae09-97301cd3ec60"
-					(reference "R302")
 					(unit 1)
 				)
 			)
